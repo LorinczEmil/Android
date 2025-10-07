@@ -1,0 +1,139 @@
+What is the default visibility modifier in Kotlin?
+public
+protected
+internal
+private
+Correct: 4
+
+Which keyword is used to declare a variable as immutable in Kotlin?
+var
+val
+const
+final
+Correct: 2
+
+What does the '?' symbol indicate in Kotlin type declarations?
+Non-nullable type
+Nullable type
+Optional type
+Generic type
+Correct: 2
+
+Which function is used to print to the console in Kotlin?
+System.out.println()
+print()
+console.log()
+echo()
+Correct: 2
+
+How do you create a singleton in Kotlin?
+Using the 'singleton' keyword
+Using the 'object' keyword
+Using the 'static' keyword
+Using the 'class' keyword with private constructor
+Correct: 2
+
+What is the Kotlin equivalent of Java's 'void'?
+Void
+null
+Unit
+Nothing
+Correct: 3
+
+Which extension function is commonly used for null-check in Kotlin?
+ifNull()
+checkNull()
+let()
+?.let { }
+Correct: 4
+
+What is the purpose of the 'data' keyword in Kotlin?
+To create abstract classes
+To create data classes with automatically generated methods
+To define database entities
+To mark classes as serializable
+Correct: 2
+
+How do you handle exceptions in Kotlin?
+Using try-catch-finally blocks
+Using throws keyword
+Using @Throws annotation only
+Kotlin doesn't have exception handling
+Correct: 1
+
+Which function is used to transform collections in Kotlin?
+transform()
+convert()
+map()
+change()
+Correct: 3
+
+What is the primary constructor in Kotlin?
+A constructor marked with 'primary' keyword
+The constructor defined in the class header
+The first constructor in the class body
+A constructor with the most parameters
+Correct: 2
+
+Which keyword is used for type casting in Kotlin?
+cast
+as
+instanceof
+type
+Correct: 2
+
+What is a sealed class in Kotlin?
+A class that cannot be instantiated
+A class with a fixed set of subclasses
+A class that is automatically serializable
+A class that can only be used within its package
+Correct: 2
+
+How do you create an extension function in Kotlin?
+Using the 'extension' keyword
+By defining a function inside the class
+By prefixing the function name with the receiver type
+Using the 'fun ClassName.functionName()' syntax
+Correct: 4
+
+What is the Elvis operator in Kotlin?
+?:
+?.
+!!
+?=
+Correct: 1
+
+Which collection type is immutable by default in Kotlin?
+List
+MutableList
+ArrayList
+LinkedList
+Correct: 1
+
+What does the 'lateinit' keyword do in Kotlin?
+Makes a variable nullable
+Defers initialization of a non-null variable
+Creates a lazy-initialized property
+Makes a variable thread-safe
+Correct: 2
+
+What is the difference between '==' and '===' in Kotlin?
+'==' checks reference, '===' checks value
+'==' checks value, '===' checks reference
+Both check value equality
+Both check reference equality
+Correct: 2
+
+Which scope function returns the context object?
+let
+run
+also
+apply
+Correct: 4
+
+What is a companion object in Kotlin?
+An object that accompanies another object
+Kotlin's equivalent of static members
+An object that implements the Companion interface
+A singleton that must be companion to a class
+Correct: 2
